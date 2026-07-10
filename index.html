@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Minha Pauta</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="toolbar">
+    <h1>Minha Pauta</h1>
+    <div class="toolbar-actions">
+      <input id="searchInput" type="search" placeholder="Buscar..." class="search-input" />
+      <select id="filterResponsavel" class="filter-select">
+        <option value="">Todos os responsáveis</option>
+      </select>
+      <select id="filterStatus" class="filter-select">
+        <option value="">Todos os status</option>
+      </select>
+      <button id="btnAddGroup" class="btn btn-primary">+ Novo grupo</button>
+      <div class="menu">
+        <button id="btnMenu" class="btn">⋮ Arquivo</button>
+        <div id="menuDropdown" class="menu-dropdown hidden">
+          <button id="btnImportJson">Importar JSON</button>
+          <button id="btnExportJson">Exportar JSON</button>
+          <button id="btnExportExcel">Exportar Excel</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="board" class="board"></main>
+
+  <p id="emptyState" class="empty-state hidden">
+    Nenhum grupo ainda. Clique em <strong>+ Novo grupo</strong> para começar
+    (ex: um empreendimento, uma cidade, ou uma categoria como "Financeiro").
+  </p>
+
+  <input type="file" id="fileInput" accept="application/json" class="hidden" />
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
